@@ -2,6 +2,7 @@
 date: 2025-08-27
 draft: true
 tags:
+  - writings
   - tech
   - essay
 aliases:

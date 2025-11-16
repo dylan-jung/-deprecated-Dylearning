@@ -2,8 +2,9 @@
 date: 2025-02-27
 draft: false
 tags:
+  - writings
   - tech
-  - design
+  - cs
 aliases:
   - isa-abi
 ---

@@ -2,6 +2,7 @@
 date: 2025-08-12
 draft: false
 tags:
+  - writings
   - tech
   - design
 aliases:

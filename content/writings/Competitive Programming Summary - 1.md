@@ -3,6 +3,7 @@ date: 2025-09-07
 draft: true
 tags:
   - tech
+  - writings
 aliases:
 ---
 

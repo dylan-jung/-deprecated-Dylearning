@@ -1,13 +1,29 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import { QuartzComponentProps } from "./quartz/components/types"
+import { QuartzPluginData } from "./quartz/plugins/vfile"
 
 const isOnboarding = (page: QuartzComponentProps) => page.fileData.slug === "index"
 const isNow = (page: QuartzComponentProps) => page.fileData.slug === "now"
-const isWritings = (page: QuartzComponentProps) =>
+const isClip = (page: QuartzComponentProps) => page.fileData.slug === "clips"
+const isInWritings = (page: QuartzComponentProps) =>
   page.fileData.slug?.startsWith("writings/") ?? false
+const isInLogs = (page: QuartzComponentProps) => page.fileData.slug?.startsWith("logs/") ?? false
 
-const onboardingAfterBody = [Component.RecentNotes()]
+const isValidPage = (f: QuartzPluginData) =>
+  !f.slug?.endsWith("index") && // index 파일이 아니고
+  !(f.slug === "clips") && // clips 파일이 아니고
+  !f.frontmatter?.tags?.includes("clips") // clips 태그 아니고
+
+const onboardingAfterBody = [
+  Component.RecentNotes({
+    limit: 5,
+    filter: isValidPage,
+    showTags: false,
+  }),
+]
+
+const clipContentAfterBody = [Component.ExternalList()]
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
@@ -18,6 +34,13 @@ export const sharedPageComponents: SharedLayout = {
       Component.ConditionalRender({
         component: comp,
         condition: isOnboarding,
+      }),
+    ),
+
+    ...clipContentAfterBody.map((comp) =>
+      Component.ConditionalRender({
+        component: comp,
+        condition: isClip,
       }),
     ),
   ],
@@ -47,7 +70,32 @@ const nowBeforeBody = [
   }),
 ]
 
+const clipsBeforeBody = [
+  Component.Flex({
+    components: [
+      { Component: Component.PageTitle(), grow: true },
+      { Component: Component.Darkmode() },
+    ],
+  }),
+]
+
 const writingsContentBeforeBody = [
+  Component.Flex({
+    components: [
+      { Component: Component.PageTitle(), grow: true },
+      { Component: Component.Darkmode() },
+    ],
+  }),
+  Component.ConditionalRender({
+    component: Component.Breadcrumbs(),
+    condition: (page) => page.fileData.slug !== "index",
+  }),
+  Component.ArticleTitle(),
+  Component.ContentMeta(),
+  Component.TagList(),
+]
+
+const logsContentBeforeBody = [
   Component.Flex({
     components: [
       { Component: Component.PageTitle(), grow: true },
@@ -83,7 +131,21 @@ export const defaultContentPageLayout: PageLayout = {
     ...writingsContentBeforeBody.map((comp) =>
       Component.ConditionalRender({
         component: comp,
-        condition: isWritings,
+        condition: isInWritings,
+      }),
+    ),
+
+    ...logsContentBeforeBody.map((comp) =>
+      Component.ConditionalRender({
+        component: comp,
+        condition: isInLogs,
+      }),
+    ),
+
+    ...clipsBeforeBody.map((comp) =>
+      Component.ConditionalRender({
+        component: comp,
+        condition: isClip,
       }),
     ),
   ],

@@ -4,7 +4,6 @@ draft: false
 tags:
   - tech
   - books
-  - log
 aliases:
 ---
 

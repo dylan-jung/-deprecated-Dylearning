@@ -4,6 +4,8 @@ longform:
   title: logs
   workflow: Default Workflow
   sceneFolder: /
-  scenes: []
+  scenes:
+    - Clean Architecture
+    - Redis For Developers
   ignoredFiles: []
 ---

@@ -11,11 +11,11 @@ const config: QuartzConfig = {
     pageTitle: "Dylearning",
     pageTitleSuffix: "",
     enableSPA: true,
-    enablePopovers: true,
+    enablePopovers: false,
     analytics: {
       provider: "plausible",
     },
-    locale: "en-US",
+    locale: "ko-KR",
     baseUrl: "dylearning.com",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
@@ -23,32 +23,34 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
+        title: "Norican",
         header: "Schibsted Grotesk",
         body: "Source Sans Pro",
         code: "IBM Plex Mono",
       },
       colors: {
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#284b63",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#fff23688",
+          light: "#ffffff", // 기본 배경
+          lightgray: "#f2f2f3", // 섹션 배경
+          gray: "#b5b5b5", // 비활성 텍스트/보더
+          darkgray: "#505050", // 본문 텍스트
+          dark: "#1f1f1f", // 제목/강조 텍스트
+          secondary: "#000000", // 링크/강조 요소
+          tertiary: "#8a8a8a", // 중간 강조(흑백톤 유지, 살짝만 존재감)
+          highlight: "rgba(0,0,0,0.06)", // 블록 하이라이트
+          textHighlight: "#fff23688", // 텍스트 하이라이트
         },
+
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#b3aa0288",
+          light: "#0f0f10", // 기본 배경
+          lightgray: "#2b2b2e", // 구분 배경
+          gray: "#737373", // 비활성 텍스트
+          darkgray: "#e0e0e0", // 본문 텍스트
+          dark: "#f5f5f5", // 제목/강조 텍스트
+          secondary: "#ffffff", // 링크/포인트
+          tertiary: "#9b9b9b", // 중간 강조(다크 모드용 중간 톤)
+          highlight: "rgba(255,255,255,0.08)", // 블록 하이라이트
+          textHighlight: "#b3aa0288", // 텍스트 하이라이트
         },
       },
     },

@@ -4,6 +4,7 @@ draft: false
 tags:
   - tech
   - design
+  - writing
 aliases:
 ---
 이전 글([[Designing a Image Search System - 1]])에서는 벡터 검색의 이론적인 부분을 살펴보았다. 이번 글에서는 저번 글에서 이해했던 내용들을 바탕으로 실제로 벡터 검색 서비스를 구현할 때 고려했던 내용들을 바탕으로 작성하려고 한다.

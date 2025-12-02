@@ -1,15 +1,7 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/ec441a89-10d6-4865-8a6f-e8b71042c6c4/deploy-status)](https://app.netlify.com/projects/funny-beijinho-528efe/deploys)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/ec441a89-10d6-4865-8a6f-e8b71042c6c4/deploy-status)](https://app.netlify.com/projects/dylearning/deploys)
 
 안녕하세요!
 소프트웨어 개발자 정민혁입니다.
-
-저는 기술이 만들어내는 변화와, 그 변화가 사람들의 삶과 비즈니스에 어떤 영향을 주는지 관찰하는 일을 정말 좋아합니다. 특히 IT 제품 분석에 큰 흥미가 있어서, 새로운 서비스나 제품을 보면 "이건 어떤 기술로 구현됐을까?", "이 기능 뒤에는 어떤 의사결정 과정이 있었을까?"를 자연스럽게 탐구하게 됐습니다.
-
-또한 저는 비즈니스 전반에도 관심이 많습니다. 기술이 단순히 멋진 기능을 구현하는 것을 넘어서, 어떤 가치를 만들고 어떤 문제를 해결할 수 있는지 고민하는 것이 재미있습니다. 기술과 비즈니스의 교차점에서 더 깊이 배우고 성장하고 싶다는 마음이 항상 있습니다.
-
-혹시나 아이디어를 나누고 싶으시거나, 편하게 대화를 나누고 싶다면 커피챗 언제든지 환영합니다! 새로운 관점과 경험을 듣는 것을 좋아해서, 다양한 주제로 이야기 나누는 것을 좋아합니다.
-
-제가 현재 어떤 것을 만들고 있고, 어떤 것들에 집중하고 있는지 궁금하시다면 [지금 하고 있는 것들](/now)페이지를 확인해 주세요.
 
 ### 📚 More from Me
 

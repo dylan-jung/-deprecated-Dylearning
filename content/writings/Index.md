@@ -21,6 +21,8 @@ longform:
     - Excellence of High Speed
     - Fundamentals of Software in Terms of Business
     - Understanding Binary Compatibility through ISA and ABI
+    - Designing a Image Search System - 2
+    - Designing a Image Search System - 1
   sceneTemplate: templates/writing.md
   ignoredFiles: []
 ---

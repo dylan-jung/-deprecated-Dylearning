@@ -13,8 +13,6 @@ longform:
     - Competitive Programming Summary - 4
     - Corelation of Rebalancing
     - Designing a Cross-platformed API
-    - Designing a Image Search System - 1
-    - Designing a Image Search System - 2
     - Designing a Shopping & Analysis
     - Designing a Subscription System - Requirements
     - Designing a Subscription System

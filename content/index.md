@@ -1,4 +1,4 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/ec441a89-10d6-4865-8a6f-e8b71042c6c4/deploy-status)](https://app.netlify.com/projects/dylearning/deploys)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/266363be-c157-411a-a435-24556966e2b9/deploy-status)](https://app.netlify.com/projects/dylearning/deploys)
 
 안녕하세요!
 소프트웨어 개발자 정민혁입니다.

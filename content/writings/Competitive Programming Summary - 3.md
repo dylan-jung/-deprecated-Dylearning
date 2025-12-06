@@ -7,10 +7,6 @@ tags:
 aliases:
   -
 ---
-
-[[Competitive Programming Summary - 1]]
-[[Competitive Programming Summary - 2]]
-
 그래프 이론에 대한 내용을 추가적으로 정리한다.
 
 ### Directed Acyclic Graphs (DAG)

@@ -6,7 +6,6 @@ tags:
   - writings
 aliases:
 ---
-
 추후 코딩테스트 혹은 competitive programming을 위해 쓸만한 아이디어와 구현 패턴을 요약한다. 근본 이론보다 실전적으로 바로 가져다 쓸 수 있는 코드 조각과 주의점 위주로 정리한다. 모든 예제는 C++과 Python을 함께 제시한다. 이 글은 Guide to Competitive Programming를 기반으로 작성한다.
 
 ### Generating Subset

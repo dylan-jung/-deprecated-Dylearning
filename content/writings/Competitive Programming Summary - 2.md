@@ -7,9 +7,6 @@ tags:
 aliases:
   -
 ---
-
-[[Competitive Programming Summary - 1]]
-
 ### Dynamic Programming
 
 - 그리디로는 optimal solution에 도달할 수 없을 때가 있다. 이러한 경우 effective하게 솔루션에 도달하기 위해 사용한다.

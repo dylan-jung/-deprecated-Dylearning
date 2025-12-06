@@ -86,10 +86,10 @@ const writingsContentBeforeBody = [
       { Component: Component.Darkmode() },
     ],
   }),
-  Component.ConditionalRender({
-    component: Component.Breadcrumbs(),
-    condition: (page) => page.fileData.slug !== "index",
-  }),
+  // Component.ConditionalRender({
+  //   component: Component.Breadcrumbs(),
+  //   condition: (page) => page.fileData.slug !== "index",
+  // }),
   Component.ArticleTitle(),
   Component.ContentMeta(),
   Component.TagList(),
@@ -102,10 +102,10 @@ const logsContentBeforeBody = [
       { Component: Component.Darkmode() },
     ],
   }),
-  Component.ConditionalRender({
-    component: Component.Breadcrumbs(),
-    condition: (page) => page.fileData.slug !== "index",
-  }),
+  // Component.ConditionalRender({
+  //   component: Component.Breadcrumbs(),
+  //   condition: (page) => page.fileData.slug !== "index",
+  // }),
   Component.ArticleTitle(),
   Component.ContentMeta(),
   Component.TagList(),

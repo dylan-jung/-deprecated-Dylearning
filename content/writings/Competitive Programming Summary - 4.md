@@ -6,7 +6,6 @@ tags:
   - writings
 aliases:
 ---
-
 # Bit-Parallel Algorithms
 
 비트 연산의 특징

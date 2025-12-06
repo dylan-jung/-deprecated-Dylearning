@@ -1,6 +1,11 @@
 @use "./base.scss";
+@use "./themes";
 
 // put your custom CSS here!
 .page-listing .tag-link {
   display: none;
+}
+
+h2.page-title a {
+  font-family: "Norican", cursive !important;
 }

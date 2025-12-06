@@ -51,5 +51,6 @@ export {
   Spacer,
   TableOfContents,
   TagContent,
-  TagList,
+  TagList
 }
+

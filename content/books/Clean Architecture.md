@@ -1,6 +1,6 @@
 ---
 date: 2025-01-06
-draft: false
+publish: true
 tags:
   - books
   - tech

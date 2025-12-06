@@ -1,6 +1,6 @@
 ---
 date: 2025-08-29
-draft: true
+publish: true
 tags:
   - book
 aliases:

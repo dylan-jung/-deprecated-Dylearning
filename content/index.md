@@ -1,3 +1,8 @@
+---
+publish: true
+---
+
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/266363be-c157-411a-a435-24556966e2b9/deploy-status)](https://app.netlify.com/projects/dylearning/deploys)
 
 안녕하세요!

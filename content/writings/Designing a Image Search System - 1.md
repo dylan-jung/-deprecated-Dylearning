@@ -1,13 +1,10 @@
 ---
-created_at: 2025-08-12
-updated_at: 2025-11-13
-dg-publish: true
-dg-home: false
-dg-show-file-tree: false
+date: 2025-08-12
 tags:
-  - tech
   - design
-  - writings
+  - tech
+  - series/designing-image-search
+  - writing
 aliases:
 ---
 광고 레퍼런스를 빠르게 찾아보기 위해, 내부에 쌓여 있는 다양한 마케팅 에셋들을 효율적으로 검색할 수 있는 도구를 설계하고 개발했다. 마케팅 에셋은 보통 이미지와 텍스트가 함께 섞여 있는 형태인데, 텍스트는 역인덱스를 사용하면 쉽게 검색할 수 있지만 이미지의 내용을 함께 검색하는 문제는 훨씬 복잡했다.

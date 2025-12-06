@@ -4,7 +4,7 @@ draft: false
 tags:
   - tech
   - design
-  - writings
+  - writing
 aliases:
 ---
 

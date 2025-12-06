@@ -17,7 +17,6 @@ longform:
     - Designing a Subscription System - Requirements
     - Designing a Subscription System
     - Designing a Text Search Engine
-    - Designing Data-Intensive Applications
     - Excellence of High Speed
     - Fundamentals of Software in Terms of Business
     - Understanding Binary Compatibility through ISA and ABI

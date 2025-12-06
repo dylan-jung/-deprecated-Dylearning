@@ -2,7 +2,7 @@
 date: 2025-02-27
 draft: false
 tags:
-  - writings
+  - writing
   - tech
   - cs
 aliases:

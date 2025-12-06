@@ -2,8 +2,9 @@
 date: 2025-09-10
 draft: true
 tags:
+  - writing
   - tech
-  - writings
+  - series/competitive-programming
 aliases:
 ---
 # Bit-Parallel Algorithms

@@ -2,7 +2,7 @@
 date: 2025-03-28
 draft: false
 tags:
-  - writings
+  - writing
   - essay
 aliases:
 ---

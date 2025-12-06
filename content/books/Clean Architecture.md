@@ -2,8 +2,8 @@
 date: 2025-01-06
 draft: false
 tags:
-  - tech
   - books
+  - tech
 aliases: clean_architecture
 ---
 

@@ -2,8 +2,9 @@
 date: 2025-09-08
 draft: false
 tags:
+  - writing
   - tech
-  - writings
+  - series/competitive-programming
 aliases:
   -
 ---

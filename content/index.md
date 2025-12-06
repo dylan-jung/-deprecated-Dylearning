@@ -3,8 +3,6 @@
 안녕하세요!
 소프트웨어 개발자 정민혁입니다.
 
-### 📚 More from Me
-
-- [Writings](/tags/writings): 에세이, 기술 설계 등 고민의 흔적들이 담겨 있습니다.
+- [Writings](/tags/writing): 에세이, 기술 설계 등 고민의 흔적들이 담겨 있습니다.
 - [Books](/tags/books): 읽은 책을 기록하고 생각을 정리합니다.
 - [Clips](/clips): 재미있게 읽은 외부 아티클들을 정리했습니다.

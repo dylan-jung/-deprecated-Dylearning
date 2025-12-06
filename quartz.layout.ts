@@ -6,8 +6,9 @@ import { QuartzPluginData } from "./quartz/plugins/vfile"
 const isOnboarding = (page: QuartzComponentProps) => page.fileData.slug === "index"
 const isNow = (page: QuartzComponentProps) => page.fileData.slug === "now"
 const isClip = (page: QuartzComponentProps) => page.fileData.slug === "clips"
-const isInWritings = (page: QuartzComponentProps) =>
-  page.fileData.slug?.startsWith("writings/") ?? false
+const isInWritingsOrBooks = (page: QuartzComponentProps) =>
+  (page.fileData.slug?.startsWith("writings/")
+  || page.fileData.slug?.startsWith("books/")) ?? false
 const isInLogs = (page: QuartzComponentProps) => page.fileData.slug?.startsWith("logs/") ?? false
 
 const isValidPage = (f: QuartzPluginData) =>
@@ -131,7 +132,7 @@ export const defaultContentPageLayout: PageLayout = {
     ...writingsContentBeforeBody.map((comp) =>
       Component.ConditionalRender({
         component: comp,
-        condition: isInWritings,
+        condition: isInWritingsOrBooks,
       }),
     ),
 

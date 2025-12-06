@@ -1,13 +1,13 @@
-# Terminal2K
+# dashboard
 
-- Theme: Terminal2K
-- Author: <a href="https://github.com/isax785" target="_blank" rel="noopener noreferrer">isax785</a>
+- Theme: dashboard
+- Author: <a href="https://github.com/incantatem2" target="_blank" rel="noopener noreferrer">incantatem2</a>
 
 ## Preview
 
-[Open live preview (Quartz)](https://quartz-themes.github.io/terminal2k/)
+[Open live preview (Quartz)](https://quartz-themes.github.io/dashboard/)
 
-[Open live preview (Publish)](https://publish.saberzero.one/terminal2k)
+[Open live preview (Publish)](https://publish.saberzero.one/dashboard)
 
 ## Usage (Quartz)
 
@@ -15,7 +15,7 @@
 
 ```yaml
 env:
-  THEME_NAME: terminal2k
+  THEME_NAME: dashboard
 ```
 
 ```yaml
@@ -28,7 +28,7 @@ env:
 ```bash
 curl -s -S -o action.sh https://raw.githubusercontent.com/saberzero1/quartz-themes/master/action.sh
 
-./action.sh terminal2k
+./action.sh dashboard
 ```
 
 ### Manual install

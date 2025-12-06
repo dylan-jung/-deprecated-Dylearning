@@ -4,7 +4,6 @@ import Breadcrumbs from "./Breadcrumbs"
 import Comments from "./Comments"
 import ConditionalRender from "./ConditionalRender"
 import ContentMeta from "./ContentMeta"
-import Darkmode from "./Darkmode"
 import DesktopOnly from "./DesktopOnly"
 import Explorer from "./Explorer"
 import ExternalList from "./ExternalList"
@@ -33,7 +32,7 @@ export {
   ConditionalRender,
   Content,
   ContentMeta,
-  Darkmode,
+  // Darkmode, 다크모드 삭제
   DesktopOnly,
   Explorer,
   ExternalList,

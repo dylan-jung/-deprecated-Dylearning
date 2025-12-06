@@ -56,7 +56,7 @@ const onboardingBeforeBody = [
   Component.Flex({
     components: [
       { Component: Component.PageTitle(), grow: true },
-      { Component: Component.Darkmode() },
+      // { Component: Component.Darkmode() },
     ],
   }),
 ]
@@ -65,7 +65,7 @@ const nowBeforeBody = [
   Component.Flex({
     components: [
       { Component: Component.PageTitle(), grow: true },
-      { Component: Component.Darkmode() },
+      // { Component: Component.Darkmode() },
     ],
   }),
 ]
@@ -74,7 +74,7 @@ const clipsBeforeBody = [
   Component.Flex({
     components: [
       { Component: Component.PageTitle(), grow: true },
-      { Component: Component.Darkmode() },
+      // { Component: Component.Darkmode() },
     ],
   }),
 ]
@@ -83,7 +83,7 @@ const writingsContentBeforeBody = [
   Component.Flex({
     components: [
       { Component: Component.PageTitle(), grow: true },
-      { Component: Component.Darkmode() },
+      // { Component: Component.Darkmode() },
     ],
   }),
   // Component.ConditionalRender({
@@ -99,7 +99,7 @@ const logsContentBeforeBody = [
   Component.Flex({
     components: [
       { Component: Component.PageTitle(), grow: true },
-      { Component: Component.Darkmode() },
+      // { Component: Component.Darkmode() },
     ],
   }),
   // Component.ConditionalRender({
@@ -159,7 +159,7 @@ export const defaultListPageLayout: PageLayout = {
     Component.Flex({
       components: [
         { Component: Component.PageTitle(), grow: true },
-        { Component: Component.Darkmode() },
+        // { Component: Component.Darkmode() },
       ],
     }),
   ],

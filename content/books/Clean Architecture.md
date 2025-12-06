@@ -2,7 +2,7 @@
 date: 2025-01-06
 publish: true
 tags:
-  - books
+  - book
   - tech
 aliases: clean_architecture
 ---

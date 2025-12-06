@@ -1,4 +1,5 @@
 ---
-draft: true
-tags: writing
+publish: false
+tags:
+ - writing
 ---

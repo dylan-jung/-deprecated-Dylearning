@@ -1,6 +1,6 @@
 ---
 date: 2025-03-11
-draft: false
+publish: true
 tags:
   - tech
   - design

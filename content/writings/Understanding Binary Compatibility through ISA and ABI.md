@@ -1,6 +1,6 @@
 ---
 date: 2025-02-27
-draft: false
+publish: true
 tags:
   - writing
   - tech

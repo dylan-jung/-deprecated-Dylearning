@@ -5,6 +5,7 @@ tags:
   - tech
   - design
   - writing
+  - rust
 aliases:
 ---
 

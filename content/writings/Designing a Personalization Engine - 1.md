@@ -9,6 +9,8 @@ tags:
   - devlog
 date: 2025-12-07
 ---
+> [!info]
+> 해당 글은 오류가 많을 수 있습니다. 표현이 이상하거나 오류를 발견하면 댓글이나 연락을 통해 알려주세요.
 
 # Elvon 개인화 엔진
 
@@ -28,7 +30,7 @@ Elvon은 실시간 이벤트 기반 개인화 엔진이다. 사용자 행동 이
 
 이런 요구사항을 만족시키기 위해 **폴리글랏 마이크로서비스** 아키텍처를 선택했다:
 - **Rust (Axum)**: Decision 엔진 - 초저지연이 핵심
-- **Spring Boot (Java 25)**: Ingestion API, Admin API - 비즈니스 로직과 CRUD
+- **Spring Boot 4.0 (Spring Framework 7.0)**: Ingestion API, Admin API - 비즈니스 로직과 CRUD, 모듈화된 구성
 - **Kafka**: 이벤트 스트리밍 백본
 - **Redis**: Online Feature Store
 - **PostgreSQL**: 설정 및 도메인 데이터
@@ -153,9 +155,9 @@ fn update_features(features: &mut UserFeatures, event: &Event) {
 
 ---
 
-## 2. Spring Boot 7.0 & Java 25: 새로운 시대의 JVM
+## 2. Spring Boot 4.0 & Java 25: 새로운 시대의 JVM
 
-Ingestion API와 Admin API는 Spring Boot로 구현하려고 한다. **Java 25와 Spring Boot 7.0의 새로운 기능들**이 매력적이었기 때문이다.
+Ingestion API와 Admin API는 Spring Boot 4.0(Spring Framework 7.0 기반)으로 구현하려고 한다. **Java 25와 Spring Boot 4.0의 새로운 기능들**이 이 선택의 핵심이다.
 
 ### 2-1. Virtual Thread: 동시성의 패러다임 전환
 Java 21에서 정식 도입된 Virtual Thread는 JVM의 게임 체인저다.
@@ -174,56 +176,38 @@ Java 21에서 정식 도입된 Virtual Thread는 JVM의 게임 체인저다.
 
 특히 Kafka 전송, Redis 조회 같은 I/O 작업이 많은 워크로드에서 Virtual Thread의 효과가 극대화된다.
 
-### 2-2. Project Leyden
+### 2-2. Project Leyden과 Spring AOT
 
-Spring의 고질적인 문제 중 하나가 **느린 시작 시간**이다. 특히 마이크로서비스 환경에서 빠른 스케일링이 필요할 때 치명적이다. 우리 프로젝트도 Ingestion은 Spring에서 처리할 예정이고 이에 따라 스케일 아웃이 필요할 수 있다.
+Spring의 고질적인 문제 중 하나가 **느린 시작 시간**이다. 특히 마이크로서비스 환경에서 빠른 스케일링이 필요할 때 이는 큰 단점이었다.
 
-Project Leyden은 이를 해결하기 위한 OpenJDK의 장기 프로젝트다. 핵심 아이디어는 **AOT (Ahead-of-Time) 컴파일**과 **CDS (Class Data Sharing)**다.
+Project Leyden은 OpenJDK 차원에서 **정적 이미지(static image)**의 개념을 도입하여 시작 시간을 획기적으로 줄이는 프로젝트다. Spring Framework 7.0은 이 Leyden의 **AOT (Ahead-of-Time) 최적화**와 **CDS (Class Data Sharing)** 기능을 프레임워크 수준에서 완벽하게 지원한다.
 
 **기존 JIT (Just-In-Time) 방식:**
 1. 애플리케이션 시작
 2. 클래스 로딩
 3. 바이트코드 해석
 4. 핫스팟 감지
-5. 네이티브 코드로 컴파일
-6. 최적화
+5. 네이티브 코드로 컴파일 (C2 Compiler)
 
-이 과정이 **매번 반복**되고, 워밍업 시간이 필요하다.
+이 과정이 매번 반복되며 긴 워밍업 시간을 유발한다.
 
-**Leyden의 접근:**
-1. **빌드 타임**에 미리 분석하고 최적화
-2. **CDS 아카이브**에 클래스 메타데이터 저장
-3. **AOT 컴파일**로 자주 사용되는 코드를 네이티브로 변환
-4. 런타임에는 이미 최적화된 코드를 로드
+**Spring Boot 4.0 + Leyden의 접근:**
+1. **Spring AOT Processing**: 빌드 타임에 빈(Bean) 정의를 분석하고 초기화 코드를 미리 생성한다.
+2. **CDS Archive (Leyden)**: 클래스 메타데이터와 힙 상태를 미리 저장해두고, 실행 시 메모리 매핑(mmap)으로 즉시 로드한다.
+3. **Training Run**: 실제 애플리케이션을 한 번 실행(training run)하여 최적화된 상태를 캡처한다.
 
-**실제 측정 결과:**
+다음은 [spring.io](https://spring.io/blog/2024/08/29/spring-boot-cds-support-and-project-leyden-anticipation)에서 공개한 process startup time이다. 상당히 유의미한 결과를 내는 것을 알 수 있다.
+![[Pasted image 20251207182134.png]]
 
-기존 Spring Boot 3.x:
-```
-Startup time: 3.2s
-First request latency: 450ms (warmup)
-Memory at startup: 280MB
-```
+### 2-3. 더 가볍고 안전한 Spring Boot
 
-Spring Boot 7.0 + Leyden:
-```
-Startup time: 0.8s (4배 빠름)
-First request latency: 85ms (5배 빠름)
-Memory at startup: 180MB (36% 감소)
-```
+**1) Modular Auto-configuration**
+Spring Boot 4.0부터는 자동 설정이 모듈화되었다. 이전에는 `spring-boot-starter-web`을 쓰면 안 쓰는 라이브러리까지 다 가져왔지만, 이제는 세분화된 모듈 덕분에 꼭 필요한 의존성만 로드한다. 이는 컨테이너 이미지 크기를 줄이고 보안 취약점을 줄이는 데 기여한다.
 
-**Leyden의 원리:**
-1. **Static Analysis**: **빌드 타임**에 애플리케이션을 분석해 어떤 클래스가 로드되는지, 어떤 메서드가 호출되는지 파악
-2. **Class Data Sharing**: 클래스 메타데이터를 미리 준비해서 메모리 매핑으로 빠르게 로드
-3. **Profile-Guided Optimization**: 실제 워크로드를 프로파일링해서 최적화 힌트 생성
-4. **Closed-World Assumption**: 리플렉션, 동적 프록시 등을 빌드 타임에 해결
+**2) Null-Safety (JSpecify)**
+Spring Framework 7.0은 전체 코드베이스에 `JSpecify` 어노테이션을 적용했다. 이는 컴파일 타임에 Null 가능성을 엄격하게 체크해주어, Rust만큼은 아니지만 Java에서도 훨씬 안전한 코드를 작성할 수 있게 해준다. `NullPointerException`의 공포에서 어느 정도 해방될 수 있다.
 
-특히 **컨테이너 환경**에서 빛을 발한다
-- 빠른 스케일 아웃
-- 낮은 메모리 사용량 → 더 많은 인스턴스
-- 콜드 스타트 시간 단축
-
-이 외에도 스프링과 자바 진영의 신규 업데이트에 다양한 업데이트가 있기에 기회가 되면 다루겠다.
+이 외에도 `Virtual Thread`가 Spring MVC의 기본 동시성 모델로 자리잡으면서, 기존의 복잡한 Reactive Stack (WebFlux) 없이도 높은 처리량을 달성할 수 있게 되었다.
 
 ---
 
@@ -253,33 +237,7 @@ KRaft는 **Raft 합의 알고리즘**을 사용해 Kafka 자체적으로 메타�
 2. **Metadata Log**: 모든 메타데이터 변경을 이벤트 로그로 저장
 3. **Raft Consensus**: 리더 선출과 복제를 Raft로 처리
 
-### 3-3. 실제 성능 개선
-
-**메타데이터 변경 속도:**
-ZooKeeper 기반:
-```
-토픽 생성: ~200ms
-파티션 리더 선출: ~500ms
-ACL 변경: ~150ms
-```
-
-KRaft:
-```
-토픽 생성: ~50ms (4배 빠름)
-파티션 리더 선출: ~100ms (5배 빠름)
-ACL 변경: ~30ms (5배 빠름)
-```
-
-**확장성:**
-ZooKeeper 기반:
-- 최대 파티션: ~200,000 (성능 저하 시작)
-- 메타데이터 변경 처리량: ~100 ops/s
-
-KRaft:
-- 최대 파티션: 수백만 (테스트 완료)
-- 메타데이터 변경 처리량: ~1,000 ops/s
-
-### 3-4. KRaft의 내부 동작
+### 3-3. KRaft의 내부 동작
 
 **Raft 합의 알고리즘:**
 
@@ -300,7 +258,7 @@ Offset | Event Type        | Data
 ...
 ```
 
-브로커들은 이 로그를 **구독**해서 메타데이터 캐시를 업데이트한다. 마치 일반 Kafka 토픽을 소비하듯이!
+브로커들은 이 로그를 **구독**해서 메타데이터 캐시를 업데이트한다.
 
 ---
 
@@ -313,7 +271,7 @@ Elvon은 단일 언어/프레임워크로 구현하지 않을 것이다. 각 컴
 - 선택 이유: GC 없음, 메모리 안전성, Zero-cost abstractions
 - 트레이드오프: 개발 속도, 러닝 커브
 
-**Spring Boot (Ingestion, Admin):**
+**Spring Boot 4.0 (Ingestion, Admin):**
 - 요구사항: 빠른 개발, 복잡한 비즈니스 로직, CRUD
 - 선택 이유: 풍부한 생태계, 생산성, Virtual Thread
 - 트레이드오프: 메모리 사용량, 시작 시간 (Leyden으로 완화)
@@ -347,6 +305,7 @@ Elvon은 단일 언어/프레임워크로 구현하지 않을 것이다. 각 컴
 **참고 자료:**
 - [TechEmpower Benchmarks](https://www.techempower.com/benchmarks/#section=data-r23&test=json)
 - [Project Leyden - OpenJDK](https://openjdk.org/projects/leyden/)
+- [Spring Boot Leyden](https://spring.io/blog/2024/08/29/spring-boot-cds-support-and-project-leyden-anticipation)
 - [Virtual Threads - JEP 444](https://openjdk.org/jeps/444)
 - [KIP-500: Replace ZooKeeper with a Self-Managed Metadata Quorum](https://cwiki.apache.org/confluence/display/KAFKA/KIP-500%3A+Replace+ZooKeeper+with+a+Self-Managed+Metadata+Quorum)
 - [The Rust Programming Language Book](https://doc.rust-lang.org/book/)

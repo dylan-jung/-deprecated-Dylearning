@@ -22,7 +22,6 @@ const changeTheme = (e: CustomEventMap["themechange"]) => {
 }
 
 const getThemeName = (theme: string) => {
-  if (theme === null) return "light"
   if (theme !== "dark" && theme !== "light") {
     return theme
   }
@@ -81,12 +80,13 @@ document.addEventListener("nav", () => {
   giscusScript.setAttribute("data-reactions-enabled", giscusContainer.dataset.reactionsEnabled)
   giscusScript.setAttribute("data-input-position", giscusContainer.dataset.inputPosition)
   giscusScript.setAttribute("data-lang", giscusContainer.dataset.lang)
-  const theme = document.documentElement.getAttribute("saved-theme")
-
-  console.log(getThemeUrl(getThemeName(theme)))
-  if (theme) {
-    giscusScript.setAttribute("data-theme", getThemeUrl(getThemeName(theme)))
-  }
+  
+  // const theme = document.documentElement.getAttribute("saved-theme")
+  // 임시적으로 변경
+  // if (theme) {
+  //   giscusScript.setAttribute("data-theme", getThemeUrl(getThemeName(theme)))
+  // }
+  giscusScript.setAttribute("data-theme", "light")
 
   giscusContainer.appendChild(giscusScript)
 

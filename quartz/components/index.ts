@@ -6,7 +6,6 @@ import ConditionalRender from "./ConditionalRender"
 import ContentMeta from "./ContentMeta"
 import DesktopOnly from "./DesktopOnly"
 import Explorer from "./Explorer"
-import ExternalList from "./ExternalList"
 import Flex from "./Flex"
 import Footer from "./Footer"
 import Graph from "./Graph"
@@ -35,7 +34,6 @@ export {
   // Darkmode, 다크모드 삭제
   DesktopOnly,
   Explorer,
-  ExternalList,
   Flex,
   FolderContent,
   Footer,

@@ -24,8 +24,6 @@ const onboardingAfterBody = [
   }),
 ]
 
-const clipContentAfterBody = [Component.ExternalList()]
-
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
@@ -35,13 +33,6 @@ export const sharedPageComponents: SharedLayout = {
       Component.ConditionalRender({
         component: comp,
         condition: isOnboarding,
-      }),
-    ),
-
-    ...clipContentAfterBody.map((comp) =>
-      Component.ConditionalRender({
-        component: comp,
-        condition: isClip,
       }),
     ),
   ],

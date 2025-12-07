@@ -44,7 +44,7 @@ Elvon은 실시간 이벤트 기반 개인화 엔진이다. 사용자 행동 이
 
 ### 1-1. 왜 Rust인가?
 
-Decision 엔진은 이 시스템의 **핫 패스(hot path)**다. 모든 페이지 로드, 모든 사용자 인터랙션마다 호출되며, 응답 시간이 직접적으로 사용자 경험에 영향을 준다.
+Decision 엔진은 이 시스템의 **핫 패스**(hot path)다. 모든 페이지 로드, 모든 사용자 인터랙션마다 호출되며, 응답 시간이 직접적으로 사용자 경험에 영향을 준다.
 
 Rust를 선택한 이유는 크게 세 가지다:
 
@@ -135,7 +135,7 @@ async fn get_user_features(
 }
 ```
 
-**빌림(borrowing)**을 통해 소유권을 이전하지 않고도 데이터를 참조할 수 있다:
+**borrowing**을 통해 소유권을 이전하지 않고도 데이터를 참조할 수 있다:
 
 ```rust
 // 불변 참조: 여러 개 동시에 가능
@@ -181,7 +181,7 @@ Java 21에서 정식 도입된 Virtual Thread는 JVM의 게임 체인저다.
 
 Spring의 고질적인 문제 중 하나가 **느린 시작 시간**이다. 특히 마이크로서비스 환경에서 빠른 스케일링이 필요할 때 이는 큰 단점이었다.
 
-Project Leyden은 OpenJDK 차원에서 **정적 이미지(static image)**의 개념을 도입하여 시작 시간을 획기적으로 줄이는 프로젝트다. Spring Framework 7.0은 이 Leyden의 **AOT (Ahead-of-Time) 최적화**와 **CDS (Class Data Sharing)** 기능을 프레임워크 수준에서 완벽하게 지원한다.
+Project Leyden은 OpenJDK 차원에서 **정적 이미지**(static image)의 개념을 도입하여 시작 시간을 획기적으로 줄이는 프로젝트다. Spring Framework 7.0은 이 Leyden의 **AOT (Ahead-of-Time) 최적화**와 **CDS (Class Data Sharing)** 기능을 프레임워크 수준에서 완벽하게 지원한다.
 
 **기존 JIT (Just-In-Time) 방식:**
 1. 애플리케이션 시작
@@ -214,7 +214,7 @@ Spring Framework 7.0은 전체 코드베이스에 `JSpecify` 어노테이션을 
 
 ## 3. Kafka KRaft: ZooKeeper 없는 오케스트레이션
 
-Kafka 4.0.0부터 **KRaft (Kafka Raft)**가 기본이 되었다. 이는 Kafka 역사상 가장 큰 아키텍처 변화 중 하나다.
+Kafka 4.0.0부터 **KRaft**(Kafka Raft)가 기본이 되었다. 이는 Kafka 역사상 가장 큰 아키텍처 변화 중 하나다.
 
 ### 3-1. ZooKeeper의 문제점
 

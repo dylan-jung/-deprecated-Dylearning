@@ -24,6 +24,23 @@ const onboardingAfterBody = [
   }),
 ]
 
+const writingsOrBooksAfterBody = [
+  Component.Comments({
+    provider: 'giscus',
+    options: {
+      repo: 'dylan-jung/Dylearning',
+      repoId: 'R_kgDOOyx6kA',
+      category: 'Announcements',
+      categoryId: 'DIC_kwDOOyx6kM4CzgU4',
+      mapping: 'pathname',
+      lightTheme: '/static/light.css',
+      darkTheme: '/static/light.css',
+      reactionsEnabled: true,
+      lang: 'ko'
+    }
+  }),
+]
+
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
@@ -33,6 +50,13 @@ export const sharedPageComponents: SharedLayout = {
       Component.ConditionalRender({
         component: comp,
         condition: isOnboarding,
+      }),
+    ),
+
+    ...writingsOrBooksAfterBody.map((comp) =>
+      Component.ConditionalRender({
+        component: comp,
+        condition: isInWritingsOrBooks,
       }),
     ),
   ],

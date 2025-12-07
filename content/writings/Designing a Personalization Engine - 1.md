@@ -7,6 +7,7 @@ tags:
   - spring
   - series/personalization-engine
   - devlog
+  - writing
 date: 2025-12-07
 ---
 > [!info]

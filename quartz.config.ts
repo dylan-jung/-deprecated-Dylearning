@@ -30,15 +30,15 @@ const config: QuartzConfig = {
       },
       colors: {
         lightMode: {
-          light: "#ffffff", // 기본 배경
-          lightgray: "#f2f2f3", // 섹션 배경
-          gray: "#b5b5b5", // 비활성 텍스트/보더
-          darkgray: "#505050", // 본문 텍스트
-          dark: "#1f1f1f", // 제목/강조 텍스트
-          secondary: "#000000", // 링크/강조 요소
-          tertiary: "#8a8a8a", // 중간 강조(흑백톤 유지, 살짝만 존재감)
-          highlight: "rgba(0,0,0,0.06)", // 블록 하이라이트
-          textHighlight: "#fff23688", // 텍스트 하이라이트
+          light: "#faf9f6",
+          lightgray: "#e5e5e5",
+          gray: "#8b8b8b",
+          darkgray: "#3a3a3a",
+          dark: "#2a2a2a",
+          secondary: "#769c7d",
+          tertiary: "#a8c5ab",
+          highlight: "rgba(118, 156, 125, 0.15)",
+          textHighlight: "#fff23688",
         },
 
         darkMode: {

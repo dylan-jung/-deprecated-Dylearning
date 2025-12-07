@@ -10,3 +10,7 @@ h2.page-title a {
   font-family: "Norican", cursive !important;
   color: black !important;
 }
+
+blockquote {
+  border-inline-start: 3px solid var(--secondary) !important;
+}

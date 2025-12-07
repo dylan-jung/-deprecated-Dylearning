@@ -26,5 +26,5 @@ About Me
 	- BM25와 같은 것들..?
 
 Rust 블로그 글 작성하기
-[[Designing a Personalization Engine - 1]] 읽어보고 하나씩 따로 써야할듯
+[[Devlog - Personalization Engine Introduction - 1]] 읽어보고 하나씩 따로 써야할듯
 https://www.bumsiku.kr/spring7-springboot4-release-overview

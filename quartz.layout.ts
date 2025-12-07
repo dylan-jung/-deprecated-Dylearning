@@ -33,8 +33,7 @@ const writingsOrBooksAfterBody = [
       category: 'Announcements',
       categoryId: 'DIC_kwDOOyx6kM4CzgU4',
       mapping: 'pathname',
-      lightTheme: '/static/light.css',
-      darkTheme: '/static/light.css',
+      darkTheme: "light", // only light mode
       reactionsEnabled: true,
       lang: 'ko'
     }

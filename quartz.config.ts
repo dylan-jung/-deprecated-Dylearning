@@ -15,7 +15,7 @@ const config: QuartzConfig = {
     analytics: {
       provider: "umami",
       websiteId: "360b1e78-b41f-44ba-8fb8-3550026222fc",
-      host: "analytics.dylearning.com"
+      host: "https://analytics.dylearning.com"
     },
     locale: "ko-KR",
     baseUrl: "blog.dylearning.com",

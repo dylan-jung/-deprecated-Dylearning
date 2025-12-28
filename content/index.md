@@ -9,7 +9,7 @@ publish: true
 
 ## 읽기 가이드
 
-### [Daily](/tags/daily)
+### [Devlog](/tags/devlog)
 짧게 남긴 기록들입니다. TIL, 작업 중 메모, 가벼운 생각들이 섞여 있습니다.
 ### [Learn](/tags/learn)
 그때그때 배운 것들을 정리합니다. 개념, 시행착오, 다시 정리해둬야 할 내용들이 여기에 모여 있습니다.

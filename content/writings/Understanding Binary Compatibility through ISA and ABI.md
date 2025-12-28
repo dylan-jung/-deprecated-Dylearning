@@ -3,7 +3,7 @@ date: 2025-02-27
 publish: true
 tags:
   - writing
-  - tech/cpu
+  - tech/os
 aliases:
   - isa-abi
 ---

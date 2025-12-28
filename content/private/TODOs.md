@@ -33,3 +33,8 @@ https://www.bumsiku.kr/spring7-springboot4-release-overview
 https://limehee.tistory.com/4
 
 https://digitalbourgeois.tistory.com/1333
+
+https://www.youtube.com/@daangntech/videos
+
+https://blog.dongjun.me/
+

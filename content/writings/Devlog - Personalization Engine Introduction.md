@@ -1,13 +1,10 @@
 ---
 publish: true
 tags:
-  - tech
-  - rust
-  - kafka
-  - spring
   - series/personalization-engine
-  - devlog
-  - writing
+  - tech/rust
+  - tech/kafka
+  - tech/spring
 date: 2025-12-07
 ---
 > [!info]

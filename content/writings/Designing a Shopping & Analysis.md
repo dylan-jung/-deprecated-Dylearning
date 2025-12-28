@@ -2,9 +2,6 @@
 date: 2025-08-28
 publish: false
 tags:
-  - writing
-  - tech
-  - design
 aliases:
 ---
 

@@ -2,7 +2,6 @@
 date: 2025-08-27
 publish: false
 tags:
-  - writing
   - tech
   - essay
 aliases:

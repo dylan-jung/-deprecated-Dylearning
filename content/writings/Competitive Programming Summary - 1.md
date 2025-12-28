@@ -2,8 +2,6 @@
 date: 2025-09-07
 publish: true
 tags:
-  - writing
-  - tech
   - series/competitive-programming
 aliases:
 ---

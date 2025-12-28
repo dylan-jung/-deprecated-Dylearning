@@ -4,7 +4,6 @@ date: 2025-12-08
 tags:
   - writing
   - spring
-  - devlog
 ---
 
 # Flyway?

@@ -218,6 +218,7 @@
 #tech
 #series
 #daily
+#book
 #essay
 #retrospectiv
 #concept

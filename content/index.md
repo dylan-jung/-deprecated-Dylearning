@@ -23,7 +23,7 @@ title: Dylearning
 - [series/competitive-programming](/tags/series/competitive-programming)
 
 **[Books](/tags/book)**  
-읽은 책을 기록합니다. 요약보다는 읽으면서 남은 생각 위주로 정리합니다.
+읽은 책을 기록합니다. 요약이나 읽으면서 남은 생각 위주로 정리합니다.
 
 **[Essay](/tags/essay)**
 생각이나 조금 더 시간을 들여 정리한 글들입니다.

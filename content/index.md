@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Dylearning
 ---
 [![Netlify Status](https://api.netlify.com/api/v1/badges/266363be-c157-411a-a435-24556966e2b9/deploy-status)](https://app.netlify.com/projects/dylearning/deploys)
 
@@ -25,4 +26,4 @@ publish: true
 읽은 책을 기록합니다. 요약보다는 읽으면서 남은 생각 위주로 정리합니다.
 
 **[Essay](/tags/essay)**
-생각이나 조금 더 시간을 들여 정리한 글들입니다. 기술, 일, 그리고 그 사이에서의 고민을 다룹니다.
+생각이나 조금 더 시간을 들여 정리한 글들입니다.

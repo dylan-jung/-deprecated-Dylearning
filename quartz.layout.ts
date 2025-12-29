@@ -6,15 +6,18 @@ import { QuartzPluginData } from "./quartz/plugins/vfile"
 const isOnboarding = (page: QuartzComponentProps) => page.fileData.slug === "index"
 const isNow = (page: QuartzComponentProps) => page.fileData.slug === "now"
 const isClip = (page: QuartzComponentProps) => page.fileData.slug === "clips"
-const isInWritingsOrBooks = (page: QuartzComponentProps) =>
+const isArticle = (page: QuartzComponentProps) =>
   (page.fileData.slug?.startsWith("writings/")
-  || page.fileData.slug?.startsWith("books/")) ?? false
+  || page.fileData.slug?.startsWith("books/")
+  || page.fileData.slug?.startsWith("devlog/"))
+  ?? false
 const isInLogs = (page: QuartzComponentProps) => page.fileData.slug?.startsWith("logs/") ?? false
 
 const isValidPage = (f: QuartzPluginData) =>
-  !f.slug?.endsWith("index") && // index 파일이 아니고
-  !(f.slug === "clips") && // clips 파일이 아니고
-  !f.frontmatter?.tags?.includes("clips") // clips 태그 아니고
+  !f.slug?.endsWith("index") // index 파일이 아니고
+  && !(f.slug === "clips") // clips 파일이 아니고
+  && !(f.frontmatter?.tags?.includes("clips")) // clips 태그 아니고
+  && !(f.slug?.startsWith("devlog/")) // devlog 파일이 아니고
 
 const onboardingAfterBody = [
   Component.RecentNotes({
@@ -55,7 +58,7 @@ export const sharedPageComponents: SharedLayout = {
     ...writingsOrBooksAfterBody.map((comp) =>
       Component.ConditionalRender({
         component: comp,
-        condition: isInWritingsOrBooks,
+        condition: isArticle,
       }),
     ),
   ],
@@ -146,7 +149,7 @@ export const defaultContentPageLayout: PageLayout = {
     ...writingsContentBeforeBody.map((comp) =>
       Component.ConditionalRender({
         component: comp,
-        condition: isInWritingsOrBooks,
+        condition: isArticle,
       }),
     ),
 

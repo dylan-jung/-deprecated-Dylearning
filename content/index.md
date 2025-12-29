@@ -5,8 +5,8 @@ title: Dylearning
 [![Netlify Status](https://api.netlify.com/api/v1/badges/266363be-c157-411a-a435-24556966e2b9/deploy-status)](https://app.netlify.com/projects/dylearning/deploys)
 
 소프트웨어 개발자 정민혁입니다.
-**끈질기게** 문제를 붙잡고, **프로**답게 판단하는 방법을 배우고 있습니다.
-더 나은 판단을 할 수 있는 사람이 되기 위해 배우고 기록합니다.
+**끈질기게** 생각하고, **프로**답게 판단하는 방법을 배우고 있습니다.
+더 나은 미래를 위해 배우고 기록합니다.
 
 **[Devlog](/tags/devlog)**
 짧게 남긴 기록들입니다. TIL, 작업 중 메모, 가벼운 생각들이 섞여 있습니다.

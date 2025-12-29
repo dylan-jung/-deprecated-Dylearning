@@ -92,23 +92,23 @@
 ### 최상위
 ```
 
-#daily
+#short
 
 ```
 
 ### 하위
 ```
 
-#daily/thought
-#daily/idea
-#daily/log
+#short/thought
+#short/idea
+#short/log
 
 ```
 
 ### 사용 예
 ```
 
-#daily #daily/thought
+#short #short/thought
 
 ```
 
@@ -191,7 +191,7 @@
 ### 일상 노트
 ```
 
-#daily + #daily/*
+#short + #short/*
 
 ```
 
@@ -217,10 +217,10 @@
 #learn
 #tech
 #series
-#daily
+#short
 #book
 #essay
-#retrospectiv
+#retrospective
 #concept
 #howto
 #troubleshooting

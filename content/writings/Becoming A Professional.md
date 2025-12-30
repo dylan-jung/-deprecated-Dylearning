@@ -1,7 +1,7 @@
 ---
 publish: true
 tags:
-  - essay/thinking
+  - "#essay/career"
 date: 2025-12-29
 ---
 지금은 2025년,

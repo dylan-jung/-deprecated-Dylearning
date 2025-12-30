@@ -1,27 +1,140 @@
-# 🗂 Obsidian Tag Guide (Simple & Sustainable)
-> 최소한의 태그로 지식과 생각을 오래 관리하기 위한 가이드
+# 🗂 Obsidian Tag System Guide v3 e)
+
+## 0. 이 시스템의 핵심 전제
+
+### ✅ 1. 메인 태그는 쓰지 않는다
+
+* `#learn`, `#series`, `#essay` **직접 사용하지 않음**
+* 항상 **슬래시 하위 태그만 사용**
+
+```
+#learn/concept     ✅
+#series/agent      ✅
+#learn             ❌
+```
 
 ---
 
-## 0. 태그 설계 원칙
+### ✅ 2. 슬래시(`/`) 태그는 상위 의미를 자동 포함한다
 
-- 태그는 **분류용**, 링크는 **관계용**
-- 한 노트당 **2~4개 태그**만 사용
-- 태그 깊이는 **최대 2단계**
-- 태그는 **늘리지 말고 재사용**
+| 사용 태그                 | 암묵적 의미 |
+| --------------------- | ------ |
+| `#learn/design`       | learn  |
+| `#learn/breakbelieve` | learn  |
+| `#series/xyz`         | series |
+| `#tech/ai`            | tech   |
+→ 상위 태그는 **개념적으로만 존재**
 
 ---
 
-## 1️⃣ 배운 것 정리 (지식 / 테크)
+### ✅ 3. 태그는 “역할”이 다르다
 
-### 최상위
+* 같은 역할의 태그는 **하나만**
+* 한 노트당 **2~4개**
+* 태그 = 분류
+  링크 = 사고의 흐름
+
+---
+
+## 1. Note Type (노트의 성격)
+
+> **이 노트는 무엇인가?**
+> 모든 노트는 여기서 **정확히 1개 선택**
+
 ```
-#learn
+#learn/*
+#short/*
+#essay/*
+#retrospective/*
+#book
 ```
 
-### 기술 도메인
+---
+
+### 1.1 Learn — 배운 것 정리
+
 ```
-#tech
+#learn/concept
+#learn/howto
+#learn/troubleshooting
+#learn/design
+#learn/performance
+#learn/breakbelieve
+```
+
+#### 기본 정의
+
+| 태그                       | 의미                  |
+| ------------------------ | ------------------- |
+| `#learn/concept`         | 새로운 개념, 정의, 이론      |
+| `#learn/howto`           | 방법, 절차              |
+| `#learn/troubleshooting` | 문제 → 원인 → 해결        |
+| `#learn/design`          | 구조, 설계, 판단          |
+| `#learn/performance`     | 성능, 비용, 최적화         |
+| `#learn/breakbelieve`    | 전제·사고방식·관점을 해체 · 전환 |
+
+---
+
+### 1.2 Short — 아주 짧은 기록
+
+```
+#short/thought
+#short/idea
+#short/log
+```
+
+* 날것의 생각
+* 빠른 캡처
+* **도메인 태그 사용 ❌**
+
+---
+
+### 1.3 Essay — 깊은 사고 / 관점
+
+```
+#essay/thinking
+#essay/career
+#essay/product
+#essay/learning
+```
+
+* 구조적 글
+* 내 관점이 중심
+* 태그는 최소화
+
+---
+
+### 1.4 Retrospective — 회고
+
+```
+#retrospective/daily
+#retrospective/weekly
+#retrospective/monthly
+#retrospective/project
+```
+
+* 반드시 **되돌아봄 + 개선 인사이트**
+* 감정 기록 ❌
+
+---
+
+### 1.5 Book — 책 노트
+
+```
+#book
+```
+
+* 단일 태그만 사용
+* 세부 분류는 **노트 내부 구조와 링크로 해결**
+
+---
+
+## 2. Domain (내용의 분야)
+
+> **무엇에 대한 이야기인가?**
+> 필요할 때만, **최대 1개**
+
+```
 #tech/frontend
 #tech/backend
 #tech/ai
@@ -29,209 +142,164 @@
 #tech/infra
 #tech/db
 #tech/system
-
 ```
-
-### 내용 유형
-```
-
-#concept
-#howto
-#troubleshooting
-#design
-#performance
-
-```
-
-### 사용 예
-```
-
-#learn #tech/ai #concept
-#learn #tech/backend #troubleshooting
-
-```
-
----
-
-## 2️⃣ Tech Series (연재 / 시리즈)
-
-### 최상위
-```
-
-#series
-
-```
-
-### 시리즈 태그
-```
-
-#series/llm
-#series/agent
-#series/search
-#series/system-design
-
-```
-
-> 특정 프로젝트 시리즈는 필요할 때만 추가
 
 ### 규칙
-- 시리즈 글에는 **항상 `#series` 포함**
-- 보통 `#learn` 또는 `#tech`와 함께 사용
 
-### 사용 예
+* `#learn/*`, `#essay/*`에서만 사용 권장
+* `#short/*`에는 사용 ❌
+
+---
+
+## 3. Series (연재 / 흐름)
+
+> **이 노트가 하나의 흐름에 속하는가?**
+
+```
+#series/*
 ```
 
-#series #series/agent #learn #tech/ai
+### 🔓 Series는 열린 집합이다
 
+* `#series/agent`
+* `#series/llm-eval`
+* `#series/search-v2`
+* `#series/whatever`
+
+👉 **자유롭게 추가 가능**
+
+---
+
+### Series 생성 규칙 (중요)
+
+1. **흐름이 있을 때만 만든다**
+2. **단발성 노트에는 사용하지 않는다**
+3. 이름은 **주제/프로젝트 단위**
+4. 끝난 시리즈는 **확장하지 않는다**
+
+📌 시리즈는 “카테고리”가 아니라 **연결선**
+
+---
+
+## 4. 공식 태그 조합 패턴
+
+### 📘 일반 지식
+
+```
+#learn/concept + #tech/ai
+#learn/design + #tech/system
 ```
 
 ---
 
-## 3️⃣ Very Small Things (일상 / 짧은 생각)
-
-### 최상위
-```
-
-#short
+### 🧠 사고 전환 / 전제 해체
 
 ```
-
-### 하위
+#learn/breakbelieve + #tech/system
+#learn/breakbelieve + #series/agent
 ```
+
+---
+
+### 🧩 설계 + 연재
+
+```
+#learn/design + #tech/system + #series/system-design
+```
+
+---
+
+### ✍️ 깊은 글
+
+```
+#essay/product
+#essay/career
+```
+
+---
+
+### 🪶 짧은 기록
+
+```
+#short/idea
+#short/thought
+```
+
+---
+
+### 🔁 회고
+
+```
+#retrospective/weekly
+#retrospective/project
+```
+
+---
+
+### 📚 책
+
+```
+#book
+```
+
+---
+
+## 5. 고정 태그 목록 (Note Type & Domain만 고정)
+
+### Note Type
+
+```
+#learn/concept
+#learn/howto
+#learn/troubleshooting
+#learn/design
+#learn/performance
+#learn/breakbelieve
 
 #short/thought
 #short/idea
 #short/log
-
-```
-
-### 사용 예
-```
-
-#short #short/thought
-
-```
-
----
-
-## 4️⃣ 깊은 생각 (에세이 / 관점)
-
-### 최상위
-```
-
-#essay
-
-```
-
-### 주제
-```
 
 #essay/thinking
 #essay/career
 #essay/product
 #essay/learning
 
-```
-
-> 깊은 글일수록 태그는 적게
-
-### 사용 예
-```
-
-#essay #essay/thinking
-
-```
-
----
-
-## 5️⃣ 회고
-
-### 최상위
-```
-
-#retrospective
-
-```
-
-### 유형
-```
-
 #retrospective/daily
 #retrospective/weekly
 #retrospective/monthly
 #retrospective/project
 
-```
-
-### 사용 예
-```
-
-#retrospective #retrospective/project
-
-```
-
----
-
-## 7️⃣ 추천 태그 조합 패턴
-
-### 지식 노트
-```
-
-#learn + #tech/* + #concept|#howto + (#draft|#done)
-
-```
-
-### 시리즈 글
-```
-
-#series + #series/* + #learn
-
-```
-
-### 일상 노트
-```
-
-#short + #short/*
-
-```
-
-### 깊은 글
-```
-
-#essay + #essay/*
-
-```
-
-### 회고
-```
-
-#retrospective + #retrospective/*
-
-```
-
----
-
-## 8️⃣ 필수 태그 요약
-
-### 핵심
-#learn
-#tech
-#series
-#short
 #book
-#essay
-#retrospective
-#concept
-#howto
-#troubleshooting
-#design
-#performance
+```
+
+### Domain
+
+```
+#tech/frontend
+#tech/backend
+#tech/ai
+#tech/llm
+#tech/infra
+#tech/db
+#tech/system
+```
+
+### Series
+
+```
+#series/*
+```
+
+(열린 집합)
 
 ---
 
-## ✅ 최종 원칙
+## 6. 애매할 때 판단 순서
 
-> **태그는 적을수록 강해진다.  
-> 검색은 태그가 아니라 링크와 내용이 한다.**
-
-#
+1. **짧고 날것이다 → `#short/*`**
+2. **배운 내용이다 → `#learn/*`**
+3. **생각이 뒤집혔다 → `#learn/breakbelieve`**
+4. **내 관점이 중심이다 → `#essay/*`**
+5. **되돌아보고 있다 → `#retrospective/*`**
+6. **책에서 출발했다 → `#book`**

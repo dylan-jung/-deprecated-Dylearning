@@ -2,9 +2,7 @@
 publish: true
 tags:
   - series/personalization-engine
-  - tech/rust
-  - tech/kafka
-  - tech/spring
+  - tech/backend
 date: 2025-12-07
 ---
 > [!info]

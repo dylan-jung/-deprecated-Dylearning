@@ -2,7 +2,7 @@
 date: 2025-03-28
 publish: false
 tags:
-  - essay/ai
+  - thinking
 aliases:
 ---
 

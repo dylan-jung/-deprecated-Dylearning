@@ -1,7 +1,7 @@
 ---
 publish: true
 tags:
-  - devlog
+  - short/log
 date: <% tp.date.now() %>
 title: Devlog <% tp.date.now() %>
 ---

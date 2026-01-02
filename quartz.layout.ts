@@ -167,7 +167,7 @@ export const defaultContentPageLayout: PageLayout = {
       }),
     ),
   ],
-  left: [],
+  left: [ Component.TableOfContents() ],
   right: [],
 }
 

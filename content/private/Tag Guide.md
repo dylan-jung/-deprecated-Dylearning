@@ -64,14 +64,14 @@
 
 #### 기본 정의
 
-| 태그                       | 의미                  |
-| ------------------------ | ------------------- |
-| `#learn/concept`         | 새로운 개념, 정의, 이론      |
-| `#learn/howto`           | 방법, 절차              |
-| `#learn/troubleshooting` | 문제 → 원인 → 해결        |
-| `#learn/design`          | 구조, 설계, 판단          |
-| `#learn/performance`     | 성능, 비용, 최적화         |
-| `#learn/breakbelieve`    | 전제·사고방식·관점을 해체 · 전환 |
+| 태그                       | 의미               |
+| ------------------------ | ---------------- |
+| `#learn/concept`         | 새로운 개념, 정의, 이론   |
+| `#learn/howto`           | 방법, 절차           |
+| `#learn/troubleshooting` | 문제 → 원인 → 해결     |
+| `#learn/design`          | 구조, 설계, 판단       |
+| `#learn/performance`     | 성능, 비용, 최적화      |
+| `#learn/breakbelieve`    | 기존 사고방식에서 문제를 발견 |
 
 ---
 

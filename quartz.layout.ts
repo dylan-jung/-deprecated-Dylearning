@@ -167,8 +167,8 @@ export const defaultContentPageLayout: PageLayout = {
       }),
     ),
   ],
-  left: [ Component.TableOfContents() ],
-  right: [],
+  left: [],
+  right: [ Component.TableOfContents()],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)

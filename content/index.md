@@ -13,8 +13,8 @@ title: Dylearning
 **[Devlog](/tags/devlog)**: 짧게 남긴 기록들입니다. TIL, 작업 중 메모, 가벼운 생각들이 섞여 있습니다.
 **[Learn](/tags/learn)**: 그때그때 배운 것들을 정리합니다. 개념, 시행착오, 다시 정리해둬야 할 내용들이 여기에 모여 있습니다.
 **[Tech](/tags/tech)**: 사용한 기술들을 분야별로 나누어 기록합니다. 백엔드,  프론트엔드, AI, 시스템 전반을 다룹니다.
+**[Books](/tags/book)**: 읽은 책을 기록합니다. 요약이나 읽으면서 남은 생각 위주로 정리합니다.
+**[Essay](/tags/essay)**: 생각이나 조금 더 시간을 들여 정리한 글들입니다.
 **[Series](/tags/series)**: 하나의 주제를 이어서 정리한 글들입니다.
 - [series/designing-image-search](/tags/series/designing-image-search)
 - [series/competitive-programming](/tags/series/competitive-programming)
-**[Books](/tags/book)**: 읽은 책을 기록합니다. 요약이나 읽으면서 남은 생각 위주로 정리합니다.
-**[Essay](/tags/essay)**: 생각이나 조금 더 시간을 들여 정리한 글들입니다.
